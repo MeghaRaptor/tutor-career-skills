@@ -10,10 +10,89 @@ Colección open-source de **40 tutores académicos en formato `SKILL.md`** pensa
 
 ## Estructura
 
-```text
 tutor-career-skills/
 ├── README.md
 └── skills/
     └── <carrera>/
         └── SKILL.md
-Carreras incluidas (40)Tecnología, Datos e IACarreraRutaEnfoqueIngeniería de Sistemasskills/ingenieria-sistemas/SKILL.mdArquitectura, cloud, bases de datos y disponibilidadIngeniería de Softwareskills/ingenieria-software/SKILL.mdDiseño modular, código limpio, APIs, depuración y pruebasCiencia de Datosskills/ciencia-datos/SKILL.mdEDA, estadística aplicada, modelado y visualizaciónIngeniería en IA y MLskills/ingenieria-ia-ml/SKILL.mdMachine learning, redes neuronales, LLMs, RAG y evaluaciónIngeniería en Ciberseguridadskills/ingenieria-ciberseguridad/SKILL.mdSeguridad defensiva, riesgos, incidentes y marcos OWASP/NIST/ISOIngeniería en Telecomunicacionesskills/ingenieria-telecomunicaciones/SKILL.mdRedes de datos, subnetting, enrutamiento, enlaces RF/ópticos y 5GIngenierías Clásicas y AplicadasCarreraRutaEnfoqueIngeniería Civilskills/ingenieria-civil/SKILL.mdEstructuras, geotecnia, hidráulica, vías y materialesIngeniería Industrialskills/ingenieria-industrial/SKILL.mdInvestigación de operaciones, inventarios, producción, Lean/Six Sigma y logísticaIngeniería Mecánicaskills/ingenieria-mecanica/SKILL.mdResistencia de materiales, termodinámica, fluidos y transferencia de calorIngeniería Eléctricaskills/ingenieria-electrica/SKILL.mdCircuitos AC/DC, fasores, sistemas trifásicos, potencia y máquinasIngeniería Electrónicaskills/ingenieria-electronica/SKILL.mdElectrónica analógica y digital, op-amps, transistores, filtros y embebidosIngeniería Mecatrónicaskills/ingenieria-mecatronica/SKILL.mdModelado dinámico, control PID/espacio de estados, actuadores, sensores y robóticaIngeniería Químicaskills/ingenieria-quimica/SKILL.mdBalances de materia y energía, termodinámica, operaciones unitarias y reactoresIngeniería Ambientalskills/ingenieria-ambiental/SKILL.mdCalidad del agua, tratamiento, residuos, evaluación de impacto y sostenibilidadCiencias de la Salud y BiocienciasCarreraRutaEnfoqueMedicinaskills/medicina/SKILL.mdAnatomía, fisiología, bioquímica, fisiopatología y razonamiento clínico académicoEnfermeríaskills/enfermeria/SKILL.mdValoración integral, Proceso de Atención de Enfermería (PAE) y seguridad del pacientePsicologíaskills/psicologia/SKILL.mdProcesos psicológicos, marcos teóricos, neuropsicología y psicometríaOdontologíaskills/odontologia/SKILL.mdAnatomía dental, oclusión, biomateriales, patología oral y criterios preclínicosFisioterapiaskills/fisioterapia/SKILL.mdBiomecánica, anatomía funcional, control motor, evaluación y ejercicio terapéuticoNutrición y Dietéticaskills/nutricion-dietetica/SKILL.mdBioquímica nutricional, metabolismo, requerimientos y dietoterapiaQuímica Farmacéuticaskills/quimica-farmaceutica/SKILL.mdFarmacocinética/farmacodinamia, química medicinal, formas farmacéuticas y controlBiotecnología y Bioingenieríaskills/biotecnologia-bioingenieria/SKILL.mdBiología molecular, genética, cinética enzimática/microbiana y bioprocesosNegocios, Finanzas y EconomíaCarreraRutaEnfoqueAdministración de Empresasskills/administracion-empresas/SKILL.mdEstrategia, diseño organizacional, liderazgo, talento humano y casosEconomíaskills/economia/SKILL.mdMicroeconomía, macroeconomía, econometría, incentivos, equilibrio y políticaFinanzas y Comercio Internacionalskills/finanzas-comercio-internacional/SKILL.mdMatemáticas financieras, valoración, riesgo, divisas y comercio exteriorContaduría Públicaskills/contaduria-publica/SKILL.mdPartida doble, estados financieros, NIIF/IFRS, costos y auditoríaNegocios Internacionalesskills/negocios-internacionales/SKILL.mdInternacionalización, cadenas de valor, aduanas, INCOTERMS y mercadosMercadeo y Marketing Digitalskills/mercadeo-marketing-digital/SKILL.mdSegmentación, propuesta de valor, embudos, SEO/SEM y analíticaCiencias Jurídicas, Políticas y SocialesCarreraRutaEnfoqueDerechoskills/derecho/SKILL.mdTeoría jurídica, análisis de casos, silogismo, subsunción y argumentaciónCiencia Políticaskills/ciencia-politica/SKILL.mdInstituciones, regímenes políticos, políticas públicas y análisis comparadoRelaciones Internacionalesskills/relaciones-internacionales/SKILL.mdTeorías de RR.II., geopolítica, diplomacia, cooperación y seguridad globalTrabajo Socialskills/trabajo-social/SKILL.mdDiagnóstico social, enfoque de derechos, políticas sociales y trabajo comunitarioDiseño, Arquitectura y ComunicaciónCarreraRutaEnfoqueArquitecturaskills/arquitectura/SKILL.mdDiseño espacial, programa, lugar y bioclimática, sistemas constructivos y referentesDiseño Gráficoskills/diseno-grafico/SKILL.mdJerarquía visual, tipografía, color, retículas, identidad y sistemas gráficosDiseño UX/UIskills/diseno-ux-ui/SKILL.mdInvestigación de usuarios, arquitectura de información, flujos, usabilidad e interfacesDiseño Industrialskills/diseno-industrial/SKILL.mdDesarrollo de producto, ergonomía, antropometría, materiales y manufacturaComunicación Social y Periodismoskills/comunicacion-social-periodismo/SKILL.mdGéneros periodísticos, verificación, estructura narrativa y análisis de mediosCiencias Exactas, Naturales y AgropecuariasCarreraRutaEnfoqueEstadística y Matemáticas Aplicadasskills/estadistica-matematicas-aplicadas/SKILL.mdProbabilidad, inferencia, regresión, álgebra lineal, cálculo y optimizaciónGeología y Geocienciasskills/geologia-geociencias/SKILL.mdMineralogía, petrología, estratigrafía, geología estructural e interpretación de campoIngeniería Agronómicaskills/ingenieria-agronomica/SKILL.mdFisiología vegetal, edafología, nutrición de cultivos, riego y manejo integradoLicenciaMIT License.
+
+## Carreras incluidas (40)
+
+### 1. Tecnología, Datos e IA
+
+| Carrera                            | Ruta                                          | Enfoque                                                       |
+|------------------------------------|-----------------------------------------------|---------------------------------------------------------------|
+| Ingeniería de Sistemas             | skills/ingenieria-sistemas/SKILL.md           | Arquitectura, cloud, bases de datos y disponibilidad          |
+| Ingeniería de Software             | skills/ingenieria-software/SKILL.md           | Diseño modular, código limpio, APIs, depuración y pruebas     |
+| Ciencia de Datos                   | skills/ciencia-datos/SKILL.md                 | EDA, estadística aplicada, modelado y visualización           |
+| Ingeniería en IA y ML              | skills/ingenieria-ia-ml/SKILL.md              | Machine learning, redes neuronales, LLMs, RAG y evaluación    |
+| Ingeniería en Ciberseguridad       | skills/ingenieria-ciberseguridad/SKILL.md     | Seguridad defensiva, riesgos, incidentes y OWASP/NIST/ISO     |
+| Ingeniería en Telecomunicaciones | skills/ingenieria-telecomunicaciones/SKILL.md | Redes de datos, subnetting, enrutamiento, enlaces RF/5G       |
+
+### 2. Ingenierías Clásicas y Aplicadas
+
+| Carrera                | Ruta                                   | Enfoque                                                       |
+|------------------------|----------------------------------------|---------------------------------------------------------------|
+| Ingeniería Civil       | skills/ingenieria-civil/SKILL.md       | Estructuras, geotecnia, hidráulica, vías y materiales         |
+| Ingeniería Industrial  | skills/ingenieria-industrial/SKILL.md  | Investigación de operaciones, inventarios, Lean/Six Sigma     |
+| Ingeniería Mecánica    | skills/ingenieria-mecanica/SKILL.md    | Resistencia de materiales, termodinámica, fluidos y calor     |
+| Ingeniería Eléctrica    | skills/ingenieria-electrica/SKILL.md   | Circuitos AC/DC, fasores, trifásicos, potencia y máquinas      |
+| Ingeniería Electrónica | skills/ingenieria-electronica/SKILL.md | Analógica/digital, op-amps, transistores, filtros y embebidos |
+| Ingeniería Mecatrónica | skills/ingenieria-mecatronica/SKILL.md | Modelado dinámico, control PID/estados, sensores y robótica    |
+| Ingeniería Química     | skills/ingenieria-quimica/SKILL.md     | Balances de materia y energía, termodinámica y reactores       |
+| Ingeniería Ambiental   | skills/ingenieria-ambiental/SKILL.md   | Calidad del agua, tratamiento, residuos, EIA y sostenibilidad |
+
+### 3. Ciencias de la Salud y Biociencias
+
+| Carrera                       | Ruta                                        | Enfoque                                                       |
+|-------------------------------|---------------------------------------------|---------------------------------------------------------------|
+| Medicina                      | skills/medicina/SKILL.md                    | Anatomía, fisiología, bioquímica, fisiopatología y clínica     |
+| Enfermería                    | skills/enfermeria/SKILL.md                  | Valoración integral, PAE y seguridad del paciente             |
+| Psicología                    | skills/psicologia/SKILL.md                  | Procesos psicológicos, teorías, neuropsicología y psicometría |
+| Odontología                   | skills/odontologia/SKILL.md                 | Anatomía dental, oclusión, biomateriales y patología oral     |
+| Fisioterapia                  | skills/fisioterapia/SKILL.md                | Biomecánica, anatomía funcional, control motor y rehabilitación|
+| Nutrición y Dietética         | skills/nutricion-dietetica/SKILL.md         | Bioquímica nutricional, metabolismo, requerimientos y dietas   |
+| Química Farmacéutica          | skills/quimica-farmaceutica/SKILL.md        | Farmacocinética/dinamia, química medicinal y control de calidad|
+| Biotecnología y Bioingeniería | skills/biotecnologia-bioingenieria/SKILL.md | Biología molecular, genética, cinética y bioprocesos          |
+
+### 4. Negocios, Finanzas y Economía
+
+| Carrera                           | Ruta                                             | Enfoque                                                       |
+|-----------------------------------|--------------------------------------------------|---------------------------------------------------------------|
+| Administración de Empresas        | skills/administracion-empresas/SKILL.md          | Estrategia, organización, liderazgo, talento humano y casos   |
+| Economía                          | skills/economia/SKILL.md                         | Microeconomía, macroeconomía, econometría y política económica|
+| Finanzas y Comercio Internacional | skills/finanzas-comercio-internacional/SKILL.md  | Matemáticas financieras, valoración, riesgo, divisas y trade  |
+| Contaduría Pública                | skills/contaduria-publica/SKILL.md               | Partida doble, estados financieros, NIIF/IFRS, costos y audit |
+| Negocios Internacionales          | skills/negocios-internacionales/SKILL.md         | Internacionalización, cadenas de valor, aduanas e INCOTERMS   |
+| Mercadeo y Marketing Digital      | skills/mercadeo-marketing-digital/SKILL.md     | Segmentación, posicionamiento, embudos, SEO/SEM y analítica    |
+
+### 5. Ciencias Jurídicas, Políticas y Sociales
+
+| Carrera                       | Ruta                                         | Enfoque                                                       |
+|-------------------------------|----------------------------------------------|---------------------------------------------------------------|
+| Derecho                       | skills/derecho/SKILL.md                      | Teoría jurídica, análisis de casos, subsunción y argumentación|
+| Ciencia Política              | skills/ciencia-politica/SKILL.md             | Instituciones, regímenes, políticas públicas y análisis      |
+| Relaciones Internacionales    | skills/relaciones-internacionales/SKILL.md | Teorías de RR.II., geopolítica, diplomacia y seguridad global |
+| Trabajo Social                | skills/trabajo-social/SKILL.md               | Diagnóstico social, enfoque de derechos y trabajo comunitario |
+
+### 6. Diseño, Arquitectura y Comunicación
+
+| Carrera                          | Ruta                                             | Enfoque                                                       |
+|----------------------------------|--------------------------------------------------|---------------------------------------------------------------|
+| Arquitectura                     | skills/arquitectura/SKILL.md                     | Diseño espacial, programa, bioclimática y sistemas constructivos|
+| Diseño Gráfico                   | skills/diseno-grafico/SKILL.md                   | Jerarquía visual, tipografía, color, retículas e identidad     |
+| Diseño UX/UI                     | skills/diseno-ux-ui/SKILL.md                     | Investigación de usuarios, arquitectura de info, flujos y UI  |
+| Diseño Industrial                | skills/diseno-industrial/SKILL.md                | Desarrollo de producto, ergonomía, materiales y manufactura    |
+| Comunicación Social y Periodismo | skills/comunicacion-social-periodismo/SKILL.md | Géneros periodísticos, verificación, narrativa y medios        |
+
+### 7. Ciencias Exactas, Naturales y Agropecuarias
+
+| Carrera                              | Ruta                                                 | Enfoque                                                       |
+|--------------------------------------|------------------------------------------------------|---------------------------------------------------------------|
+| Estadística y Matemáticas Aplicadas  | skills/estadistica-matematicas-aplicadas/SKILL.md    | Probabilidad, inferencia, regresión, álgebra lineal y cálculo |
+| Geología y Geociencias               | skills/geologia-geociencias/SKILL.md                 | Mineralogía, petrología, estratigrafía y geología estructural |
+| Ingeniería Agronómica                | skills/ingenieria-agronomica/SKILL.md                | Fisiología vegetal, edafología, nutrición, riego y manejo     |
+
+## Licencia
+
+MIT License.
